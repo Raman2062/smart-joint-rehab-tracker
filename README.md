@@ -2,7 +2,7 @@
 
 A low-cost wearable that measures knee angle and exercise repetitions, with a web app that gives live feedback to the patient and shows progress over time.
 
-> **Status:** In development (Week 1 of 8: requirements, risk analysis and parts). Nothing in this repository has been clinically validated.
+>  
 
 ## Overview
 
